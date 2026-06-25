@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TRENCH CRUSADE – Field Manual SK</title>
+  <meta name="description" content="Osobný slovenský field dossier pre Trench Crusade: pravidlá, armády, print plán, maľovanie a cheatsheet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Special+Elite&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=visual-battlefield-1" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="smoke" aria-hidden="true"></div>
+  <header class="top-command classified-card">
+    <button class="menu-btn" id="menuBtn" aria-label="Otvoriť menu">☰</button>
+    <a class="brand" href="#home" aria-label="Domov">
+      <span class="brand-mark">✠</span>
+      <span>
+        <strong>TRENCH CRUSADE</strong>
+        <small>Carcass Front Field Dossier / SK</small>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="archive-label">SEARCH FIELD ARCHIVE</span>
+      <input id="globalSearch" class="search" type="search" placeholder="Hľadať v spise…" />
+      <button id="clearSearch" class="btn small ghost" type="button">CLEAR</button>
+      <button id="openPaletteBtn" class="btn small ghost" type="button" data-open-palette="true">COMMAND</button>
+      <button id="printBtn" class="btn small">PRINT PLAYSHEET</button>
+    </div>
+  </header>
+
+  <aside class="field-sidebar black-dossier" id="sidebar">
+    <div class="side-title">
+      <span class="blood-stamp">FIELD INDEX</span>
+      <b>SECTOR 07-B</b>
+    </div>
+    <nav>
+      <a href="#home"><span>00</span> Dashboard</a>
+      <a href="#rules"><span>01</span> Rules</a>
+      <a href="#armies"><span>02</span> Armies</a>
+      <a href="#heretic-legions"><span>03</span> Heretic Legions</a>
+      <a href="#trench-pilgrims"><span>04</span> Trench Pilgrims</a>
+      <a href="#new-antioch-proxy"><span>05</span> New Antioch Proxy</a>
+      <a href="#builder"><span>06</span> Warband Builder</a>
+      <a href="#scenario-generator"><span>07</span> Scenario Generator</a>
+      <a href="#map-generator"><span>08</span> Visual Battlefield</a>
+      <a href="#tracker"><span>09</span> Tracker</a>
+      <a href="#roster-sheet"><span>10</span> Roster Sheet</a>
+      <a href="#print-plan"><span>11</span> Field Workshop</a>
+      <a href="#painting"><span>12</span> Painting</a>
+      <a href="#campaign"><span>13</span> Campaign Ledger</a>
+      <a href="#cheatsheet"><span>14</span> Playsheet</a>
+      <a href="#official-layer"><span>15</span> Official Layer</a>
+      <a href="#glossary"><span>16</span> Glossary</a>
+    </nav>
+    <div class="sidebar-note warning-stripe">
+      <b>CLASSIFIED / FIELD COPY</b>
+      <p>Presné staty, pointy a wording schopností over v aktuálnom oficiálnom rulebooku. Tento web je osobná fan-made pomôcka.</p>
+    </div>
+  </aside>
+
+  <main id="app" class="app-main">
+    <div id="contentFrame" class="content-frame"></div>
+  </main>
+
+  <footer class="footer typewriter-note">
+    <span>Osobný fan-made field manual. Nie oficiálny produkt.</span>
+    <span>Static HTML/CSS/JS · GitHub Pages ready</span>
+  </footer>
+
+  <script src="data.js?v=visual-battlefield-1"></script>
+  <script src="app.js?v=visual-battlefield-1"></script>
+</body>
+</html>

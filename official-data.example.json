@@ -1,0 +1,67 @@
+{
+  "game": "Trench Crusade",
+  "sourceVersion": "EXAMPLE ONLY",
+  "sourceName": "EXAMPLE ONLY - local official data format sample",
+  "importedAt": "2026-06-24",
+  "notes": "This sample contains no real official stats or rule text. Replace every EXAMPLE ONLY value with data from your own legally obtained source for personal local use.",
+  "factions": [
+    {
+      "id": "heretic-legions",
+      "name": "Heretic Legions",
+      "sourcePage": "EXAMPLE ONLY"
+    },
+    {
+      "id": "trench-pilgrims",
+      "name": "Trench Pilgrims",
+      "sourcePage": "EXAMPLE ONLY"
+    }
+  ],
+  "mappings": [
+    {
+      "officialUnitId": "example-heretic-priest",
+      "localUnitId": "heretic-priest",
+      "aliases": [
+        "Heretic Priest",
+        "EXAMPLE ONLY"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "example-heretic-priest",
+      "localUnitId": "heretic-priest",
+      "aliases": [
+        "Heretic Priest"
+      ],
+      "factionId": "heretic-legions",
+      "name": "Heretic Priest",
+      "sourcePage": "EXAMPLE ONLY",
+      "cost": "EXAMPLE ONLY",
+      "baseSize": "EXAMPLE ONLY",
+      "stats": {
+        "movement": "EXAMPLE ONLY",
+        "ranged": "EXAMPLE ONLY",
+        "melee": "EXAMPLE ONLY",
+        "armour": "EXAMPLE ONLY"
+      },
+      "keywords": [
+        "EXAMPLE ONLY KEYWORD"
+      ],
+      "equipment": [
+        {
+          "name": "EXAMPLE ONLY EQUIPMENT",
+          "sourcePage": "EXAMPLE ONLY",
+          "note": "Name only. Check your official source for exact rules."
+        }
+      ],
+      "abilities": [
+        {
+          "name": "EXAMPLE ONLY ABILITY NAME",
+          "sourcePage": "EXAMPLE ONLY",
+          "note": "Ability name/reference only. See official source for exact wording."
+        }
+      ],
+      "notes": "Short local note only. Do not paste full rulebook wording here if this file will be public."
+    }
+  ]
+}
